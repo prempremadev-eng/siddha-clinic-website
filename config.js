@@ -5,8 +5,8 @@ const CLINIC = {
   degree: "MD (Varma)",
   address: "Chennai (முழு முகவரி விரைவில்)",
   timing: "நேரம் விரைவில்",
-  phone: "9080350950",
-  whatsapp: "919080350950",
+  phone: "9080350959",
+  whatsapp: "919080350959",
   map: "",           // clinic ready aana pinbu Google Maps link
   facebook: "https://www.facebook.com/",
   instagram: "https://www.instagram.com/"
