@@ -12,7 +12,7 @@ function toast(msg) {
   clearTimeout(box.timer);
   box.timer = setTimeout(() => box.classList.remove("show"), 3000);
 }
-const soon = () => toast(lang === "ta" ? "தொலைபேசி எண் விரைவில் சேர்க்கப்படும்" : "Phone number coming soon");
+const soon = () => toast(lang === "ta" ? "இந்த விவரம் விரைவில் சேர்க்கப்படும்" : "Coming soon");
 
 const links = {
   call: CLINIC.phone && "tel:+91" + CLINIC.phone,
