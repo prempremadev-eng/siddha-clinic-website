@@ -1,13 +1,13 @@
 // Doctor kitta details vaangina IDHU ONLY mathanum.
 const CLINIC = {
-  name: "சித்த மருத்துவமனை",
-  doctor: "மருத்துவர் பெயர்",
-  degree: "படிப்பு & பதிவு எண் (விரைவில்)",
-  address: "முகவரி விரைவில்",
+  name: "Nalam Varma Siddha Clinic",
+  doctor: "Dr. V. Agilan",
+  degree: "MD (Varma)",
+  address: "Chennai",
   timing: "நேரம் விரைவில்",
-  phone: "",      // 10 digit
-  whatsapp: "",   // 91 + 10 digit
-  map: "https://www.google.com/maps",
+  phone: "9080350950",
+  whatsapp: "919080350950",
+  map: "https://www.google.com/maps/search/?api=1&query=Nalam+Varma+Siddha+Clinic+Chennai",
   facebook: "https://www.facebook.com/",
   instagram: "https://www.instagram.com/"
 };
