@@ -160,4 +160,7 @@ html = f'''<!DOCTYPE html>
 <script src="script.js"></script>
 </body>
 </html>'''
+# version number: pazhaya cache-a browser use pannama irukka
+import re
+html = re.sub(r"(img/[a-z-]+\.jpg|style\.css|script\.js|config\.js|logo\.svg)", r"\1?v=2", html)
 open("index.html","w",encoding="utf-8").write(html)
