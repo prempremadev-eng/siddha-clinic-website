@@ -116,7 +116,7 @@ html = f'''<!DOCTYPE html>
 </section>
 <div class="marquee" aria-hidden="true"><div>{marquee}{marquee}</div></div>
 <section id="about" class="split">
-  <div class="about-img reveal"></div>
+  <img class="doc-img reveal" src="img/doctor.jpg" alt="Dr. V. Agilan" width="545" height="680">
   <div class="reveal">
     {t("About the clinic","எங்களைப் பற்றி","h2")}
     {t("We listen first, check the pulse, and then suggest treatment and food habits suited to you.","முதலில் உங்கள் பிரச்சனையைக் கேட்டு, நாடி பார்த்து, உங்களுக்கு ஏற்ற சிகிச்சையும் உணவு முறையும் பரிந்துரைக்கிறோம்.","p")}
@@ -150,7 +150,7 @@ html = f'''<!DOCTYPE html>
 </main>
 <footer>
   {t("This website is for information only and is not a substitute for medical advice. Results differ from person to person. In an emergency, go to a hospital.","இந்த website தகவலுக்காக மட்டுமே; மருத்துவ ஆலோசனைக்கு மாற்று அல்ல. பலன் நபருக்கு நபர் மாறுபடும். அவசர நிலையில் உடனே மருத்துவமனைக்குச் செல்லவும்.","p")}
-  {t("Pictures are AI-generated illustrations, not photos of this clinic or its patients.","படங்கள் AI மூலம் உருவாக்கப்பட்ட மாதிரிகள்; இந்த clinic அல்லது நோயாளிகளின் உண்மைப் படங்கள் அல்ல.","p")}
+  {t("Apart from the doctor's photo, pictures are AI-generated illustrations, not this clinic or its patients.","மருத்துவர் படம் தவிர மற்ற படங்கள் AI மூலம் உருவாக்கப்பட்ட மாதிரிகள்; இந்த clinic அல்லது நோயாளிகளின் படங்கள் அல்ல.","p")}
   <p>© <span id="year"></span> <span data-cfg="name"></span></p>
 </footer>
 <div class="float"><a data-link="whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a><a data-link="call" href="#" aria-label="Call">📞</a><a href="#top" id="up" aria-label="Top">↑</a></div>

@@ -27,6 +27,7 @@ h1{font-size:clamp(2rem,5.5vw,3.8rem);line-height:1.25;margin:.5rem 0 1rem;backg
 .marquee div{display:inline-flex;gap:3rem;padding-right:3rem;animation:slide 30s linear infinite}
 .split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:3rem;align-items:center}
 .about-img{min-height:340px;border-radius:var(--r);background:url(img/medicine.jpg) center/cover,linear-gradient(135deg,var(--g),var(--d));box-shadow:var(--s)}
+.doc-img{width:100%;max-width:420px;height:auto;justify-self:center;border-radius:var(--r);box-shadow:var(--s)}
 .doctor{margin-top:1rem;padding:1rem;border-left:5px solid var(--a);background:#fff;border-radius:8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:1.8rem}
 .card{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--s);transition:transform .25s,opacity .7s,translate .7s}
