@@ -35,8 +35,8 @@ $("#lang").addEventListener("click", () => {
 $("#menu").addEventListener("click", () => $("#nav").classList.toggle("open"));
 $$("#nav a").forEach(a => a.addEventListener("click", () => $("#nav").classList.remove("open")));
 
-$$(".tab").forEach(tab => tab.addEventListener("click", () => {
-  $$(".tab, .panel").forEach(el => el.classList.remove("on"));
+$$(".tab[data-tab]").forEach(tab => tab.addEventListener("click", () => {
+  $$(".tab[data-tab], .panel").forEach(el => el.classList.remove("on"));
   tab.classList.add("on");
   $("#p-" + tab.dataset.tab).classList.add("on");
 }));
@@ -90,3 +90,13 @@ for (let i = 0; i < 14; i++) {
   leaf.style.animationDuration = 9 + Math.random() * 9 + "s";
   $(".leaves").append(leaf);
 }
+
+// body map: dot or button click -> show that part
+function showPart(part) {
+  $$(".dot, .part").forEach(el => el.classList.toggle("on", el.dataset.part === part));
+  $$(".info").forEach(el => el.classList.toggle("on", el.id === "b-" + part));
+}
+$$(".dot, .part").forEach(el => {
+  el.addEventListener("click", () => showPart(el.dataset.part));
+  el.addEventListener("keydown", e => { if (e.key === "Enter") showPart(el.dataset.part); });
+});

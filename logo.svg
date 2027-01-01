@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Nalam Varma Siddha Clinic">
+  <circle cx="50" cy="50" r="48" fill="#0f3325"/>
+  <circle cx="50" cy="50" r="42" fill="none" stroke="#d9a441" stroke-width="2.5"/>
+  <path d="M50 74C26 66 22 44 27 28c16 3 26 17 23 46Z" fill="#5fb37c"/>
+  <path d="M50 74c24-8 28-30 23-46-16 3-26 17-23 46Z" fill="#8fd19f"/>
+  <circle cx="50" cy="24" r="7" fill="#d9a441"/>
+  <path d="M50 74V46M30 80q20 8 40 0" stroke="#d9a441" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
